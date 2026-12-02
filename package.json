@@ -1,0 +1,12 @@
+{
+  "name": "johnmsemblante-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "generate:assets": "node scripts/generate-assets.mjs",
+    "generate:stats": "node scripts/generate-stats.mjs",
+    "validate": "python scripts/validate-assets.py"
+  }
+}
